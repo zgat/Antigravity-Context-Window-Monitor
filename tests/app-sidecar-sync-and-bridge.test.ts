@@ -547,11 +547,11 @@ describe('[app-sidecar-sync-and-bridge]', () => {
             const releaseInfo: PluginReleaseInfo = {
                 version: '1.17.6',
                 tagName: 'v1.17.6',
-                releaseUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.17.6',
+                releaseUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.17.6',
                 releaseNotesSummary: 'Ambient HUD, Calendar 52w heatmap, and App-IDE hot sync.',
                 assetName: 'antigravity-context-monitor-app-1.17.6.zip',
-                assetUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/antigravity-context-monitor-app-1.17.6.zip',
-                checksumsUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/SHA256SUMS.txt',
+                assetUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/antigravity-context-monitor-app-1.17.6.zip',
+                checksumsUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/SHA256SUMS.txt',
             };
             const applyCalls: Array<{ targetPluginDir: string; version: string }> = [];
 
@@ -785,7 +785,7 @@ describe('[app-sidecar-sync-and-bridge]', () => {
             // Strict external URL validation
             expect((await provider.handleAction({
                 command: 'openExternalUrl',
-                url: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases',
+                url: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases',
             })).ok).toBe(true);
             expect(openedUrls.length).toBe(1);
 

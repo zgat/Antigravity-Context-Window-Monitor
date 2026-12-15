@@ -1288,7 +1288,7 @@ modelInternalId\tsettings-tip-model-internal-id\tShow Model Internal ID\t显示�
             </label>
             <details id="settings-agent-install" class="stg-guide-details">
                 <summary>${tBiHtml('Install or upgrade with an AI agent', '通过 AI 智能体安装或升级')}</summary>
-                <p class="stg-hint-note"><code>${esc(tBi('Follow AGENTS.md in AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor to install or upgrade this plugin.', '请按 AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor 仓库的 AGENTS.md 安装或升级该插件。'))}</code></p>
+                <p class="stg-hint-note"><code>${esc(tBi('Follow AGENTS.md in zgat/Antigravity-Context-Window-Monitor to install or upgrade this plugin.', '请按 zgat/Antigravity-Context-Window-Monitor 仓库的 AGENTS.md 安装或升级该插件。'))}</code></p>
             </details>
         </section>`;
 

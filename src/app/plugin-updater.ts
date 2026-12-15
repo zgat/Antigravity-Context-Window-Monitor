@@ -760,7 +760,7 @@ export interface ResolveApprovedReleaseOptions {
 
 /**
  * Re-resolve an approved GitHub Release directly from the official repository API
- * (`AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor`) and bind its exact
+ * (`zgat/Antigravity-Context-Window-Monitor`) and bind its exact
  * tag, expected ZIP asset, and fail-closed `SHA256SUMS.txt` asset before Apply.
  */
 export async function resolveApprovedRelease(

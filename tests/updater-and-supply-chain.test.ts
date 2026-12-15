@@ -348,18 +348,18 @@ describe('[app-plugin-updater]', () => {
                     headers: { etag: '"etag-2"' },
                     body: Buffer.from(JSON.stringify({
                         tag_name: 'v1.17.6',
-                        html_url: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.17.6',
+                        html_url: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.17.6',
                         published_at: '2026-11-23T00:00:00Z',
                         body: '## Highlights\n- Opt-in CDP overlays\n- Self-updater',
                         assets: [
                             {
                                 name: 'antigravity-context-monitor-app-1.17.6.zip',
-                                browser_download_url: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/antigravity-context-monitor-app-1.17.6.zip',
+                                browser_download_url: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/antigravity-context-monitor-app-1.17.6.zip',
                                 size: 123456,
                             },
                             {
                                 name: 'SHA256SUMS.txt',
-                                browser_download_url: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/SHA256SUMS.txt',
+                                browser_download_url: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.17.6/SHA256SUMS.txt',
                             },
                         ],
                     }), 'utf8'),
@@ -476,12 +476,12 @@ describe('[app-plugin-updater]', () => {
                 return {
                     version,
                     tagName: `v${version}`,
-                    releaseUrl: `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v${version}`,
+                    releaseUrl: `https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v${version}`,
                     releaseNotesSummary: 'New features',
                     assetName: `antigravity-context-monitor-app-${version}.zip`,
-                    assetUrl: `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v${version}/antigravity-context-monitor-app-${version}.zip`,
+                    assetUrl: `https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v${version}/antigravity-context-monitor-app-${version}.zip`,
                     checksumsUrl: withChecksums
-                        ? `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v${version}/SHA256SUMS.txt`
+                        ? `https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v${version}/SHA256SUMS.txt`
                         : null,
                 };
             }
@@ -825,10 +825,10 @@ describe('[supply-chain-unit]', () => {
                 return {
                     version,
                     tagName: `v${version}`,
-                    releaseUrl: `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v${version}`,
+                    releaseUrl: `https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v${version}`,
                     releaseNotesSummary: 'Release notes',
                     assetName: `antigravity-context-monitor-app-${version}.zip`,
-                    assetUrl: `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v${version}/antigravity-context-monitor-app-${version}.zip`,
+                    assetUrl: `https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v${version}/antigravity-context-monitor-app-${version}.zip`,
                     checksumsUrl,
                 };
             }
@@ -860,7 +860,7 @@ describe('[supply-chain-unit]', () => {
                 const mismatchSha = computeSha256Hex(mismatchedZip).toUpperCase();
                 const rel = makeReleaseInfo(
                     '1.18.0',
-                    'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
+                    'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
                 );
                 const mismatchRes = await applyAppPluginUpdate({
                     targetPluginDir: targetDir,
@@ -907,7 +907,7 @@ describe('[supply-chain-unit]', () => {
                 const sha = computeSha256Hex(newZip);
                 const rel = makeReleaseInfo(
                     '1.18.0',
-                    'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
+                    'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
                 );
 
                 // Allow plugin.json swap to succeed, then persistently lock main.mjs mid-swap!
@@ -952,13 +952,13 @@ describe('[supply-chain-unit]', () => {
       <entry>
         <id>tag:github.com,2008:Repository/12345/v1.19.0-beta.1</id>
         <updated>2026-11-28T00:00:00Z</updated>
-        <link rel="alternate" type="text/html" href="https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.19.0-beta.1"/>
+        <link rel="alternate" type="text/html" href="https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.19.0-beta.1"/>
         <title>v1.19.0-beta.1</title>
       </entry>
       <entry>
         <id>tag:github.com,2008:Repository/12345/v1.18.0</id>
         <updated>2026-11-27T00:00:00Z</updated>
-        <link rel="alternate" type="text/html" href="https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.18.0"/>
+        <link rel="alternate" type="text/html" href="https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.18.0"/>
         <title>v1.18.0</title>
       </entry>
     </feed>`;
@@ -1069,12 +1069,12 @@ describe('[supply-chain-unit]', () => {
                 const zipName = 'antigravity-context-monitor-app-1.18.0.zip';
                 const releaseNoSum = {
                     tag_name: 'v1.18.0',
-                    html_url: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.18.0',
+                    html_url: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.18.0',
                     assets: [
                         {
                             name: zipName,
                             size: zip180.length,
-                            browser_download_url: `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/${zipName}`,
+                            browser_download_url: `https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/${zipName}`,
                         },
                     ],
                 };
@@ -1142,7 +1142,7 @@ describe('[supply-chain-unit]', () => {
                         ...releaseNoSum.assets,
                         {
                             name: 'SHA256SUMS.txt',
-                            browser_download_url: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
+                            browser_download_url: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
                         },
                     ],
                 };
@@ -1262,6 +1262,26 @@ describe('[w1a-release-identity-and-rollback]', () => {
         // ─── 2. Release Identity, Conflicting Checksums, Re-Resolve & Locking ────
 
         describe('W1A-FIX-6: Release identity binding, conflicting SHA256SUMS rejection, pre-Apply re-resolve & update lock', () => {
+            it('binds the App fork to its own release even for a bare semver tag', () => {
+                const repo = 'zgat/Antigravity-Context-Window-Monitor';
+                const original = 'AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor';
+                const url = 'https://github.com/' + repo + '/releases';
+                const file = 'antigravity-context-monitor-app-1.18.5.zip';
+                const release = {
+                    version: '1.18.5', tagName: '1.18.5', assetName: file,
+                    releaseUrl: url + '/tag/1.18.5',
+                    assetUrl: url + '/download/1.18.5/' + file,
+                    checksumsUrl: url + '/download/1.18.5/SHA256SUMS.txt',
+                };
+                expect(validateReleaseIdentity(release).repoSlug).toBe(repo);
+                expect(() => validateReleaseIdentity({ ...release, repoSlug: original })).toThrow(/unapproved/i);
+                for (const key of ['assetUrl', 'checksumsUrl', 'releaseUrl'] as const) {
+                    expect(() => validateReleaseIdentity({
+                        ...release, [key]: release[key].replace(repo, original),
+                    })).toThrow();
+                }
+            });
+
             it('rejects conflicting checksum filenames case-insensitively in both core and installer', async () => {
                 const installer = await import(INSTALLER_PATH);
                 const h1 = 'a'.repeat(64);

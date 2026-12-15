@@ -126,7 +126,7 @@ export function buildAboutTabContent(version = resolveRuntimeVersion(), options?
         `Runtime version ${versionTag} (resolved from single-source manifest). Optional CDP overlays mount read-only Shadow DOM widgets only when the user explicitly enables CDP.`,
         `当前运行时版本 ${versionTag}（来自单一事实源清单）。可选 CDP 悬浮层仅在用户显式启用调试端口时挂载只读 Shadow DOM 组件。`,
     )}</p>
-            <a class="about-github-link" data-action="openExternalUrl" data-url="https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor" href="https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor" target="_blank" rel="noopener noreferrer">${ICON.externalLink} <span>${tBiHtml('GitHub Repository (MIT)', 'GitHub 开源仓库（MIT）')}</span></a>
+            <a class="about-github-link" data-action="openExternalUrl" data-url="https://github.com/zgat/Antigravity-Context-Window-Monitor" href="https://github.com/zgat/Antigravity-Context-Window-Monitor" target="_blank" rel="noopener noreferrer">${ICON.externalLink} <span>${tBiHtml('GitHub Repository (MIT)', 'GitHub 开源仓库（MIT）')}</span></a>
         </div>
     </section>`;
 

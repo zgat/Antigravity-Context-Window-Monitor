@@ -116,7 +116,7 @@ describe('Real-System Integration: Local HTTP CONNECT Proxy TLS & Standalone Liv
             key: pki.validKeyPem,
             cert: pki.validCertPem,
         }, (req, res) => {
-            if (req.url === '/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/pkg.zip') {
+            if (req.url === '/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/pkg.zip') {
                 res.writeHead(302, {
                     Location: 'https://objects.githubusercontent.com/dl/v1.18.0/pkg.zip',
                 });
@@ -184,7 +184,7 @@ describe('Real-System Integration: Local HTTP CONNECT Proxy TLS & Standalone Liv
         const expectedAuth = `Basic ${Buffer.from('bob:p4ssw0rd', 'utf8').toString('base64')}`;
 
         try {
-            const startUrl = 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/pkg.zip';
+            const startUrl = 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/pkg.zip';
 
             // 1A. plugin-updater.ts traverses CONNECT tunnel on BOTH initial hop & 302 redirect hop with CA verification
             connectLog.length = 0;
@@ -228,13 +228,13 @@ describe('Real-System Integration: Local HTTP CONNECT Proxy TLS & Standalone Liv
             })).rejects.toThrow(/self-signed|unable to verify|certificate/i);
 
             // 3. Valid CA but mismatched certificate hostname fails SNI/hostname check
-            await expect(fetchAllowedHttps('https://api.github.com/repos/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/latest', {
+            await expect(fetchAllowedHttps('https://api.github.com/repos/zgat/Antigravity-Context-Window-Monitor/releases/latest', {
                 env: proxyEnv,
                 ca: pki.caPem,
                 timeoutMs: 5_000,
             })).rejects.toThrow(/altname|hostname|does not match/i);
 
-            await expect(installer.fetchBufferWithAllowlist('https://api.github.com/repos/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/latest', {
+            await expect(installer.fetchBufferWithAllowlist('https://api.github.com/repos/zgat/Antigravity-Context-Window-Monitor/releases/latest', {
                 env: proxyEnv,
                 ca: pki.caPem,
                 timeoutMs: 5_000,

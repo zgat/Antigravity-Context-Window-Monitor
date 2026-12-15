@@ -1,5 +1,7 @@
 # Antigravity Context Window Monitor
 
+> **zgat App fork** · [Download the App plugin](https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/latest). The App installer and update checker use releases from this fork. It adds APFS copy-on-write staging and date/model filters for sessions. IDE marketplace links still refer to the [original project](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor).
+
 See how much context a conversation has left in Antigravity App and IDE. Inspect individual model calls, follow swarm members, compare cache usage and reference costs, and check 5-hour and weekly quota reset times alongside passive API-equivalent quota cap estimates (`Est. API-Eqv Cap`). You can also show context and quota usage in the `agy` CLI status line.
 
 [中文文档](readme_CN.md) · [Install](#3-step-install--upgrade) · [AI agent instructions](AGENTS.md) · [Interface gallery](#interface-gallery) · [v1.18.5 release notes](docs/releases/1.18.5.md) · [Changelog](CHANGELOG.md)
@@ -28,16 +30,16 @@ https://github.com/user-attachments/assets/2a84844d-1f4a-4b27-b5b8-ffdc964f80cb
 
 Paste this sentence to any AI coding agent (Antigravity, Claude Code, Codex), or run the zero-clone installer directly (automatic HTTPS allowlist + fail-closed `SHA256SUMS.txt` verification):
 
-> Read `AGENTS.md` in `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor` and install/upgrade Antigravity Context Monitor for my Antigravity App.
+> Read `AGENTS.md` in `https://github.com/zgat/Antigravity-Context-Window-Monitor` and install/upgrade Antigravity Context Monitor for my Antigravity App.
 
 ```bash
 # macOS / Linux (curl + node)
-curl -fsSL https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
+curl -fsSL https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
 ```
 
 ```powershell
 # Windows PowerShell (irm + node)
-$f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
+$f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
 ```
 
 Enable **Antigravity Context Monitor** in **Customizations → Installed** (`customization://antigravity-context-monitor`), then open via the side panel **`+`** menu (`AUX_PANE`) or **Plugins → Context Monitor** (`SIDEBAR`). When upgrading over a running sidecar, toggle **Off → On** safely — never kill the running Antigravity process. See [AGENTS.md](AGENTS.md) for local builds (`--local-dir` / `--no-remote-fallback`) and `--status --check-remote`.
@@ -138,7 +140,7 @@ Open the context ring or the quota indicator for details while you work in the c
 
 ## Guides and license
 
-Maintained by **AGI-is-going-to-arrive**. [Architecture](docs/architecture.md) · [Telemetry, pricing and CLI status line](docs/telemetry-and-pricing.md) · [CDP overlays](docs/cdp-overlays.md) · [Design system](DESIGN.md) · [Product specification](PRODUCT.md) · [MIT License](LICENSE)
+Original project by **AGI-is-going-to-arrive**. [Architecture](docs/architecture.md) · [Telemetry, pricing and CLI status line](docs/telemetry-and-pricing.md) · [CDP overlays](docs/cdp-overlays.md) · [Design system](DESIGN.md) · [Product specification](PRODUCT.md) · [MIT License](LICENSE)
 
 ## Acknowledgments
 

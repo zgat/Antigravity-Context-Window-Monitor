@@ -318,9 +318,12 @@ describe('[schema-and-package-hygiene]', () => {
 
             expect(pkg.dependencies).toBeUndefined();
             expect(pkg.version).toBe(pluginManifest.version);
+            expect(pluginManifest.repository).toBe('https://github.com/zgat/Antigravity-Context-Window-Monitor');
+            expect(pluginManifest.homepage).toBe(pluginManifest.repository);
+            expect(pkg.repository.url).toBe(pluginManifest.repository + '.git');
             expect(pkg.icon).toBe('assets/icon.png');
             expect(fs.existsSync(path.join(REPO_ROOT, pkg.icon))).toBe(true);
-            expect(pkg.homepage).toMatch(/^https:\/\/github\.com\/AGI-is-going-to-arrive\/Antigravity-Context-Window-Monitor/);
+            expect(pkg.homepage).toMatch(/^https:\/\/github\.com\/zgat\/Antigravity-Context-Window-Monitor/);
             expect(pkg.bugs?.url).toBe('https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/issues');
             expect(pkg.galleryBanner).toEqual({ color: '#0D1014', theme: 'dark' });
             expect(pkg.categories).toEqual(['Visualization', 'Other']);
@@ -569,7 +572,7 @@ describe('[app-plugin-manifest]', () => {
             const md = fs.readFileSync(agentsPath, 'utf8');
             expect(md).toContain('## English');
             expect(md).toContain('## 中文');
-            expect(md).toContain('AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor');
+            expect(md).toContain('zgat/Antigravity-Context-Window-Monitor');
             expect(md).toContain('--from-github');
             expect(md).toContain('--upgrade');
             expect(md).toContain('--status');

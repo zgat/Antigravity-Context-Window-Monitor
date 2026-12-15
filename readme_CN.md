@@ -1,5 +1,7 @@
 # Antigravity 上下文窗口监控
 
+> **zgat 维护的 App 分支** · [下载插件](https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/latest)。App 安装器和更新检查均使用本仓库发布的版本，支持 APFS 写时复制和按日期、模型筛选会话。IDE 商店链接仍指向[原项目](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor)。
+
 在 Antigravity App 和 IDE 中查看当前会话还剩多少上下文。你可以逐次查看模型调用、跟踪子智能体、核对缓存与参考费用，并查看 5 小时和每周配额的重置时间与被动推算的**估算 API 等效配额**（`Est. API-Eqv Cap`）。`agy` CLI 用户还可以在终端状态行查看上下文与配额读数。
 
 [English](README.md) · [安装与升级](#三步安装与升级) · [AI 安装指引](AGENTS.md#中文) · [界面实景](#界面实景) · [v1.18.5 发布说明](docs/releases/1.18.5.md#中文) · [变更日志](CHANGELOG.md#1185-中文)
@@ -28,16 +30,16 @@ https://github.com/user-attachments/assets/ec0e1ff2-88bd-43d3-8eda-c61b3712a47c
 
 将下面这一句话发送给任意 AI 编程助手（Antigravity、Claude Code、Codex），或直接运行零克隆安装命令（强制 HTTPS 域名白名单与 fail-closed `SHA256SUMS.txt` 校验）：
 
-> 请阅读 `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor` 中的 `AGENTS.md`，为我的 Antigravity App 安装或升级 Antigravity Context Monitor。
+> 请阅读 `https://github.com/zgat/Antigravity-Context-Window-Monitor` 中的 `AGENTS.md`，为我的 Antigravity App 安装或升级 Antigravity Context Monitor。
 
 ```bash
 # macOS / Linux（curl + node）
-curl -fsSL https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
+curl -fsSL https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
 ```
 
 ```powershell
 # Windows PowerShell（irm + node）
-$f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
+$f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
 ```
 
 在 **Customizations → Installed**（`customization://antigravity-context-monitor`）中启用 **Antigravity Context Monitor**，随后通过侧边栏 **`+`** 菜单（`AUX_PANE`）或左侧 **Plugins → Context Monitor**（`SIDEBAR`）打开。覆盖升级运行中的 Sidecar 时，请手动**关闭再重新开启**插件——绝不强杀正在运行的 Antigravity 进程。本地显式安装（`--local-dir` / `--no-remote-fallback`）与状态核验（`--status --check-remote`）详见 [AGENTS.md](AGENTS.md#中文)。
@@ -138,7 +140,7 @@ antigravity-ide --install-extension antigravity-context-monitor-<version>.vsix -
 
 ## 进阶文档与协议
 
-项目由 **AGI-is-going-to-arrive** 维护。[架构设计](docs/zh/architecture.md) · [遥测、计价与 CLI 状态行](docs/zh/telemetry-and-pricing.md) · [CDP 悬浮层](docs/zh/cdp-overlays.md) · [设计系统](docs/zh/design.md) · [产品规格](docs/zh/product.md) · [MIT 许可证说明](docs/zh/license.md)
+原项目由 **AGI-is-going-to-arrive** 维护。[架构设计](docs/zh/architecture.md) · [遥测、计价与 CLI 状态行](docs/zh/telemetry-and-pricing.md) · [CDP 悬浮层](docs/zh/cdp-overlays.md) · [设计系统](docs/zh/design.md) · [产品规格](docs/zh/product.md) · [MIT 许可证说明](docs/zh/license.md)
 
 ## 致谢
 

@@ -1,6 +1,6 @@
 # AGENTS.md — One-Sentence Install & Upgrade Contract for AI Agents
 
-Repository: `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor`  
+Repository: `https://github.com/zgat/Antigravity-Context-Window-Monitor`
 Product: **Antigravity Context Window Monitor** — community plugin using the official **Antigravity App** Sidecar API (`AUX_PANE` + `SIDEBAR` + `SKILL.md` + opt-in `agy-statusline.mjs`) and **Antigravity IDE** VSIX extension.
 
 ---
@@ -9,7 +9,7 @@ Product: **Antigravity Context Window Monitor** — community plugin using the o
 
 ### One-Sentence User Prompt (Copy & Paste to Any AI Agent)
 
-> Read `AGENTS.md` in `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor` and install/upgrade Antigravity Context Monitor for my Antigravity App.
+> Read `AGENTS.md` in `https://github.com/zgat/Antigravity-Context-Window-Monitor` and install/upgrade Antigravity Context Monitor for my Antigravity App.
 
 ### Mandatory AI Agent Safety Boundaries
 
@@ -31,15 +31,15 @@ Use one of these single commands (add `--version <x.y.z>` to pin a release, or `
 
 - **macOS / Linux (`curl` + `node`):**
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
+  curl -fsSL https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
   ```
 - **Windows (PowerShell `irm` + `node`):**
   ```powershell
-  $f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
+  $f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
   ```
 - **Cross-Platform Pure Node One-Liner (macOS / Windows / Linux):**
   ```bash
-  node -e "const fs=require('fs'),os=require('os'),p=require('path'),cp=require('child_process');fetch('https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(s=>{const f=p.join(os.tmpdir(),'acm-install.mjs');fs.writeFileSync(f,s);try{cp.execFileSync(process.execPath,[f,'--from-github'],{stdio:'inherit'})}finally{fs.rmSync(f,{force:true})}})"
+  node -e "const fs=require('fs'),os=require('os'),p=require('path'),cp=require('child_process');fetch('https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(s=>{const f=p.join(os.tmpdir(),'acm-install.mjs');fs.writeFileSync(f,s);try{cp.execFileSync(process.execPath,[f,'--from-github'],{stdio:'inherit'})}finally{fs.rmSync(f,{force:true})}})"
   ```
 
 #### (b) Install / Upgrade from a Local Clone
@@ -97,7 +97,7 @@ If the user also uses **Antigravity IDE**:
 
 ### 给任意 AI 智能体的一句话提示词（直接复制发送）
 
-> 请阅读 `https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor` 中的 `AGENTS.md`，为我的 Antigravity App 安装或升级 Antigravity Context Monitor。
+> 请阅读 `https://github.com/zgat/Antigravity-Context-Window-Monitor` 中的 `AGENTS.md`，为我的 Antigravity App 安装或升级 Antigravity Context Monitor。
 
 ### AI 智能体强制安全边界
 
@@ -119,15 +119,15 @@ If the user also uses **Antigravity IDE**:
 
 - **macOS / Linux（`curl` + `node`）：**
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
+  curl -fsSL https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs -o /tmp/acm-install.mjs && node /tmp/acm-install.mjs --from-github && rm -f /tmp/acm-install.mjs
   ```
 - **Windows（PowerShell `irm` + `node`）：**
   ```powershell
-  $f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
+  $f = Join-Path $env:TEMP 'acm-install.mjs'; irm 'https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs' -OutFile $f; node $f --from-github; Remove-Item $f -Force
   ```
 - **跨平台纯 Node 一行命令（macOS / Windows / Linux 通用）：**
   ```bash
-  node -e "const fs=require('fs'),os=require('os'),p=require('path'),cp=require('child_process');fetch('https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(s=>{const f=p.join(os.tmpdir(),'acm-install.mjs');fs.writeFileSync(f,s);try{cp.execFileSync(process.execPath,[f,'--from-github'],{stdio:'inherit'})}finally{fs.rmSync(f,{force:true})}})"
+  node -e "const fs=require('fs'),os=require('os'),p=require('path'),cp=require('child_process');fetch('https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/main/scripts/install-app-plugin.mjs').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(s=>{const f=p.join(os.tmpdir(),'acm-install.mjs');fs.writeFileSync(f,s);try{cp.execFileSync(process.execPath,[f,'--from-github'],{stdio:'inherit'})}finally{fs.rmSync(f,{force:true})}})"
   ```
 
 #### (b) 从本地源码仓库安装 / 升级

@@ -2514,11 +2514,11 @@ describe('[w1b-app-runtime-hardening]', () => {
                                     releaseInfo: {
                                         version: '1.18.0',
                                         tagName: 'v1.18.0',
-                                        releaseUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.18.0',
+                                        releaseUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.18.0',
                                         releaseNotesSummary: 'v1.18.0',
                                         assetName: 'antigravity-context-monitor-app-1.18.0.zip',
-                                        assetUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/antigravity-context-monitor-app-1.18.0.zip',
-                                        checksumsUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
+                                        assetUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/antigravity-context-monitor-app-1.18.0.zip',
+                                        checksumsUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/download/v1.18.0/SHA256SUMS.txt',
                                     },
                                 };
                             }
@@ -2719,7 +2719,7 @@ describe('[w1b-app-runtime-hardening]', () => {
                             updateAvailable: false,
                             checkedAt: 1_764_200_000_000,
                             etag: '"v11711"',
-                            releaseUrl: 'https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/releases/tag/v1.17.11',
+                            releaseUrl: 'https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/tag/v1.17.11',
                             releaseNotesSummary: 'v1.17.11 release',
                         }),
                     },

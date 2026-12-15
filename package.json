@@ -6,13 +6,13 @@
   "publisher": "AGI-is-going-to-arrive",
   "license": "MIT",
   "icon": "assets/icon.png",
-  "homepage": "https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor#readme",
+  "homepage": "https://github.com/zgat/Antigravity-Context-Window-Monitor#readme",
   "bugs": {
     "url": "https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor.git"
+    "url": "https://github.com/zgat/Antigravity-Context-Window-Monitor.git"
   },
   "galleryBanner": {
     "color": "#0D1014",
