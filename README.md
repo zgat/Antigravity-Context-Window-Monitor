@@ -1,6 +1,6 @@
 # Antigravity Context Window Monitor
 
-> **zgat App fork** · [Download the App plugin](https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/latest). The App installer and update checker use releases from this fork. It adds APFS copy-on-write staging and date/model filters for sessions. IDE marketplace links still refer to the [original project](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor).
+> **zgat App fork** · [Download the App plugin](https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/latest). The App installer and update checker use releases from this fork. Fork version 1.18.6 is based on upstream v1.18.5. It adds APFS copy-on-write staging, read-only WAL snapshots, and session filters by date and model. IDE marketplace links still refer to the [original project](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor).
 
 See how much context a conversation has left in Antigravity App and IDE. Inspect individual model calls, follow swarm members, compare cache usage and reference costs, and check 5-hour and weekly quota reset times alongside passive API-equivalent quota cap estimates (`Est. API-Eqv Cap`). You can also show context and quota usage in the `agy` CLI status line.
 

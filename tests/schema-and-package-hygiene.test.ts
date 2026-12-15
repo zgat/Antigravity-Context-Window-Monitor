@@ -330,7 +330,7 @@ describe('[schema-and-package-hygiene]', () => {
             expect(Array.isArray(pkg.keywords)).toBe(true);
             expect(pkg.keywords.length).toBeGreaterThanOrEqual(5);
             expect(pkg.scripts.package).toBe(
-                `node scripts/package-app-plugin.mjs --package-vsix --baseImagesUrl https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/v${pkg.version} --baseContentUrl https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/blob/v${pkg.version}`,
+                `node scripts/package-app-plugin.mjs --package-vsix --baseImagesUrl https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/${pkg.version} --baseContentUrl https://github.com/zgat/Antigravity-Context-Window-Monitor/blob/${pkg.version}`,
             );
 
             // 10 currencies incl. CAD + v1.18.4 quota-value boolean settings (glossary-compliant)
@@ -1118,7 +1118,7 @@ describe('[client-bundle-and-packaging]', () => {
             expect(pkg.main).toBe('./dist-stage/ide/extension.js');
             expect(pkg.scripts['vscode:prepublish']).toContain('build:bundles');
             expect(pkg.scripts['vscode:prepublish']).not.toContain('tsc -p ./');
-            expect(pkg.scripts.package).toBe(`node scripts/package-app-plugin.mjs --package-vsix --baseImagesUrl https://raw.githubusercontent.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/v${pkg.version} --baseContentUrl https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor/blob/v${pkg.version}`);
+            expect(pkg.scripts.package).toBe(`node scripts/package-app-plugin.mjs --package-vsix --baseImagesUrl https://raw.githubusercontent.com/zgat/Antigravity-Context-Window-Monitor/${pkg.version} --baseContentUrl https://github.com/zgat/Antigravity-Context-Window-Monitor/blob/${pkg.version}`);
             expect(pkg.scripts.package).not.toContain('npx');
             expect(pkg.scripts['test:dist']).toBe('node scripts/test-dist.mjs');
             expect(pkg.scripts['typecheck:client']).toContain('tsconfig.client.json');

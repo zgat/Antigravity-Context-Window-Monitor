@@ -461,15 +461,15 @@ describe('[v1.18.5] Version Bump, Issue #91 (showPanelHoverTooltips) & Issue #92
 
     // ─── 1. Version Bump & Manifest / Schema Contract ────────────────────────
 
-    describe('1. Version 1.18.5 manifest, fallback version & VS Code setting schema', () => {
-        it('bumps package.json, app-plugin/plugin.json, FALLBACK_APP_VERSION, and package script URLs to 1.18.5', () => {
+    describe('1. Version 1.18.6 manifest, fallback version & VS Code setting schema', () => {
+        it('bumps package.json, app-plugin/plugin.json, FALLBACK_APP_VERSION, and package script URLs to 1.18.6', () => {
             const pkg = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8'));
             const plugin = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'app-plugin/plugin.json'), 'utf8'));
 
-            expect(pkg.version).toBe('1.18.5');
-            expect(plugin.version).toBe('1.18.5');
-            expect(FALLBACK_APP_VERSION).toBe('1.18.5');
-            expect(pkg.scripts.package).toContain('/v1.18.5');
+            expect(pkg.version).toBe('1.18.6');
+            expect(plugin.version).toBe('1.18.6');
+            expect(FALLBACK_APP_VERSION).toBe('1.18.6');
+            expect(pkg.scripts.package).toContain('/1.18.6');
             expect(pkg.scripts.package).not.toContain('/v1.18.4');
 
             const prop = pkg.contributes.configuration.properties['antigravityContextMonitor.showPanelHoverTooltips'];

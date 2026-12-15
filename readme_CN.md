@@ -1,6 +1,6 @@
 # Antigravity 上下文窗口监控
 
-> **zgat 维护的 App 分支** · [下载插件](https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/latest)。App 安装器和更新检查均使用本仓库发布的版本，支持 APFS 写时复制和按日期、模型筛选会话。IDE 商店链接仍指向[原项目](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor)。
+> **zgat 维护的 App 分支** · [下载插件](https://github.com/zgat/Antigravity-Context-Window-Monitor/releases/latest)。App 安装器和更新检查均使用本仓库发布的版本。本分支的 1.18.6 基于原项目 v1.18.5，支持 APFS 写时复制、只读 WAL 快照和按日期、模型筛选会话。IDE 商店链接仍指向[原项目](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor)。
 
 在 Antigravity App 和 IDE 中查看当前会话还剩多少上下文。你可以逐次查看模型调用、跟踪子智能体、核对缓存与参考费用，并查看 5 小时和每周配额的重置时间与被动推算的**估算 API 等效配额**（`Est. API-Eqv Cap`）。`agy` CLI 用户还可以在终端状态行查看上下文与配额读数。
 
